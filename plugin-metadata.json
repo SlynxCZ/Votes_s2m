@@ -1,0 +1,8 @@
+{
+    "name": "votes",
+    "display_name": "Votes",
+    "description": "Votes: custom votes, vote kick, vote ban and vote map, on center menus",
+    "author": "Slynx (˙·٠● S l y n x ●٠·˙)",
+    "url": "https://github.com/SlynxCZ/Votes_s2m",
+    "version": "{{semver}} @ {{github-sha}}"
+}
